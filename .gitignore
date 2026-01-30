@@ -1,9 +1,3 @@
-# Dependencies
-node_modules
-package-lock.json
-yarn.lock
-pnpm-lock.yaml
-
 # Build output
 dist
 build
@@ -41,3 +35,9 @@ coverage
 
 # Misc
 *.tsbuildinfo
+
+# Private notes - DO NOT PUSH TO GITHUB!
+PORTFOLIO_NOTES.md
+NOTES.md
+STRATEGY.md
+*PRIVATE*.md
